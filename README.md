@@ -1,168 +1,246 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B84FF,55:38BDF8,100:34D399&height=240&section=header&text=Rajesh%20Sarkar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Next.js%20%C2%B7%20AI&descSize=19&descAlignY=57" width="100%" alt="Rajesh Sarkar, Full Stack Developer" />
+<img src="https://res.cloudinary.com/datu4yytq/image/upload/v1793421303/banner_2_qhkm8w.svg" alt="Rajesh Sarkar — Full Stack Developer · MERN · Next.js · AI" width="100%" />
 
-<a href="https://prorajeshsarkar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/rajesh-sarkar-9777b0302/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/rajeshsarkar95?tab=followers"><img src="https://img.shields.io/github/followers/rajeshsarkar95?style=for-the-badge&logo=github&label=Followers&color=161B22&labelColor=0D1117" alt="GitHub followers" /></a>
-<img src="https://img.shields.io/badge/Open%20to%20Work-34D399?style=for-the-badge" alt="Open to work" />
+<a href="https://github.com/rajeshsarkar95">
+  <img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=rajeshsarkar95&theme=github-dark&hide_border=true&radius=12&custom_title=Contribution%20Graph"
+  alt="Contribution graph"
+  width="100%"
+/>
+</a>
 
-<br /><br />
-
-<a href="#-about">About</a> &nbsp;•&nbsp;
-<a href="#-featured-work">Work</a> &nbsp;•&nbsp;
-<a href="#-tech-stack">Stack</a> &nbsp;•&nbsp;
-<a href="#-ai-engineering">AI</a> &nbsp;•&nbsp;
-<a href="#-github-activity">Activity</a> &nbsp;•&nbsp;
-<a href="#-lets-connect">Connect</a>
+<p>
+  <a href="https://prorajeshsarkar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/rajesh-sarkar-9777b0302/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/rajeshsarkar95"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/rajeshsarkar95?tab=followers"><img src="https://img.shields.io/github/followers/rajeshsarkar95?style=for-the-badge&logo=github&label=Followers&color=0D1117&labelColor=21262d" alt="GitHub followers" /></a>
+  <a href="https://www.linkedin.com/in/rajesh-sarkar-9777b0302/"><img src="https://img.shields.io/badge/Open%20to%20Work-34D399?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to work" /></a>
+</p>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## ✦ About
+##  About
 
-I'm a **Full Stack Developer** building production-ready web applications with modern JavaScript, scalable APIs and clean architecture. I like turning complex requirements into **reliable, maintainable software**, and I'm now extending that foundation into **AI-powered products** using LLMs and RAG.
-
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🧩 Build</h3>
-      Full-stack products with React, Next.js, Node.js and Express.
-    </td>
-    <td width="33%" valign="top">
-      <h3>📚 Deepen</h3>
-      Data Structures &amp; Algorithms, System Design and advanced full-stack development.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🤖 Explore</h3>
-      Generative AI, RAG pipelines, assistants and agents.
-    </td>
-  </tr>
-</table>
-
----
-
-## ✦ Featured Work
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎓 EduManage</h3>
-      <p align="center"><b>Education Management Platform</b></p>
-      <p>Educational operations in one centralized dashboard.</p>
-      <ul>
-        <li>Students, teachers, classes &amp; subjects</li>
-        <li>Attendance, exams, fees &amp; timetable</li>
-        <li>Authentication, authorization &amp; notifications</li>
-        <li>Built-in AI assistant</li>
-        <li>REST API architecture</li>
-      </ul>
-      <p align="center"><code>Next.js</code> <code>React</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code></p>
-      <p align="center">
-        <a href="https://edu-manage-eta.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-8B84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="EduManage live demo" /></a>
-        <a href="https://github.com/rajeshsarkar95/EduManage"><img src="https://img.shields.io/badge/Source%20Code-161B22?style=for-the-badge&logo=github&logoColor=white" alt="EduManage source code" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎁 UphaarBox</h3>
-      <p align="center"><b>Modern Gifting Platform</b></p>
-      <p>Full-stack e-commerce focused on smooth product discovery and simple purchasing.</p>
-      <ul>
-        <li>Product browsing &amp; discovery</li>
-        <li>Simple purchase flow</li>
-        <li>REST API backend</li>
-      </ul>
-      <p align="center"><code>React</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>REST APIs</code></p>
-      <p align="center">
-        <a href="https://uphaarbox.com/"><img src="https://img.shields.io/badge/Visit%20Live%20Site-34D399?style=for-the-badge&logo=vercel&logoColor=white" alt="UphaarBox live site" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## ✦ Tech Stack
-
-<div align="center">
+Full Stack Developer focused on building production-ready web applications with modern JavaScript, scalable APIs and clean architecture. I like turning complex requirements into reliable, maintainable software, and I'm now extending that foundation into AI-powered products using LLMs and RAG.
 
 <table>
   <tr>
-    <td width="180"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux&theme=dark" alt="React, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind, Redux" /></td>
-  </tr>
-  <tr>
-    <td><b>Backend &amp; Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark" alt="Node.js, Express, MongoDB, MySQL, PostgreSQL" /></td>
-  </tr>
-  <tr>
-    <td><b>Tools &amp; Cloud</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,aws,vercel,postman,docker&theme=dark" alt="Git, GitHub, AWS, Vercel, Postman, Docker" /></td>
-  </tr>
-  <tr>
-    <td><b>Real-time &amp; Hosting</b></td>
-    <td><code>Socket.IO</code> <code>REST APIs</code> <code>Render</code></td>
-  </tr>
-  <tr>
-    <td><b>AI Engineering</b></td>
-    <td><code>LLM APIs</code> <code>RAG</code> <code>AI Assistants</code> <code>Prompt Engineering</code></td>
+    <td width="50%" valign="top">
+
+** Currently**
+
+- Advanced Full-Stack Development
+- Data Structures & Algorithms
+- System Design
+- Generative AI & RAG
+
+</td>
+    <td width="50%" valign="top">
+
+**⚙️ At a glance**
+
+| | |
+| --- | --- |
+| **Role** | Full Stack Developer |
+| **Frontend** | React · Next.js · TypeScript |
+| **Backend** | Node.js · Express · REST APIs |
+| **Data** | MongoDB · MySQL · PostgreSQL |
+| **Real-time** | Socket.IO |
+| **Cloud** | AWS · Vercel · Render |
+
+</td>
   </tr>
 </table>
 
-</div>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
----
+##  Tech Stack
 
-## ✦ AI Engineering
+<table>
+  <tr>
+    <td width="190"><b> Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux&theme=dark" alt="Frontend stack" /></td>
+  </tr>
+  <tr>
+    <td><b>🛠 Backend &amp; Database</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark" alt="Backend and database stack" /></td>
+  </tr>
+  <tr>
+    <td><b>☁️ Tools &amp; Cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,aws,vercel,postman,docker&theme=dark" alt="Tools and cloud" /></td>
+  </tr>
+  <tr>
+    <td><b> AI Engineering</b></td>
+    <td>LLM APIs · RAG · AI Assistants · Prompt Engineering · AI-powered Web Apps</td>
+  </tr>
+</table>
 
-My goal is to combine **Full-Stack Engineering + AI** into practical, production-ready applications. I'm currently building and exploring document Q&A, assistants and agents on top of a RAG pipeline:
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+##  Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+###  EduManage
+**Education Management Platform**
+
+A full-stack platform that brings educational operations into one centralized dashboard.
+
+- Students, teachers, classes & subjects
+- Attendance, exams, fees & timetable
+- Authentication, authorization & notifications
+- Built-in AI assistant
+- REST API architecture
+
+`Next.js` `React` `Node.js` `Express.js` `MongoDB`
+
+<a href="https://edu-manage-eta.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-8B84FF?style=flat-square&logo=vercel&logoColor=white" alt="EduManage live demo" /></a>
+<a href="https://github.com/rajeshsarkar95/EduManage"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="EduManage source" /></a>
+
+</td>
+    <td width="50%" valign="top">
+
+###  UphaarBox
+**Modern Gifting Platform**
+
+A full-stack e-commerce application focused on smooth product discovery and a simple purchasing experience.
+
+- Product browsing & discovery
+- Purchase flow
+- REST API backend
+
+`React` `Node.js` `Express.js` `MongoDB` `REST APIs`
+
+<a href="https://uphaarbox.com/"><img src="https://img.shields.io/badge/Live%20Site-34D399?style=flat-square&logo=vercel&logoColor=white" alt="UphaarBox live site" /></a>
+
+</td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/rajeshsarkar95/EduManage">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rajeshsarkar95&repo=EduManage&bg_color=0D1117&border_color=30363D&title_color=8B84FF&icon_color=38BDF8&text_color=C9D1D9&border_radius=12" alt="EduManage repository card" />
+  </a>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+##  AI Engineering
+
+My goal is to combine **Full-Stack Engineering + AI** to build practical, production-ready applications. I'm currently building and exploring document Q&A, assistants and agents on top of a RAG pipeline:
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a1440','primaryBorderColor':'#8b84ff','primaryTextColor':'#e6e6ff','lineColor':'#8b84ff'}}}%%
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1a1440','primaryBorderColor':'#8b84ff','primaryTextColor':'#e6e6ff','lineColor':'#8b84ff','secondaryColor':'#0b2230','tertiaryColor':'#0b0a1f'}}}%%
 flowchart LR
   D[Documents] --> C[Chunking] --> E[Embeddings] --> V[(Vector DB)]
   Q[User question] --> R[Retrieve context]
   V --> R --> L[LLM] --> A[Grounded answer]
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## ✦ Learning Roadmap
+##  Engineering Focus
 
-**DSA path**
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1a1440','primaryBorderColor':'#8b84ff','primaryTextColor':'#e6e6ff','lineColor':'#38bdf8','tertiaryColor':'#0b0a1f'}}}%%
+flowchart TB
+  SE([Software Engineering]) --> FE[Frontend]
+  SE --> BE[Backend]
+  SE --> AI[AI]
+  FE --> FE1["React · Next.js<br/>TypeScript · Redux"]
+  BE --> BE1["Node · Express<br/>REST APIs · Databases"]
+  AI --> AI1["LLM APIs · RAG<br/>AI Agents"]
+  FE1 --> SD[System Design]
+  BE1 --> SD
+  AI1 --> SD
+  SD --> DSA[Data Structures & Algorithms]
+```
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Currently Learning
+
+**Data Structures & Algorithms**
 
 `Arrays` → `Strings` → `Hashing` → `Two Pointers` → `Sliding Window` → `Stack` → `Queue` → `Linked List` → `Trees` → `Graphs` → `Dynamic Programming`
 
-<table width="100%">
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ Advanced Development</h3>
-      <ul>
-        <li>TypeScript</li>
-        <li>System Design &amp; Backend Architecture</li>
-        <li>Performance Optimization</li>
-        <li>Testing &amp; CI/CD</li>
-        <li>AWS</li>
-      </ul>
-    </td>
+
+**Advanced Development**
+
+- TypeScript
+- System Design
+- Backend Architecture
+- Performance Optimization
+- Testing
+- CI/CD
+- AWS
+
+</td>
     <td width="50%" valign="top">
-      <h3>🧠 AI Engineering</h3>
-      <ul>
-        <li>LLM APIs</li>
-        <li>Embeddings &amp; Vector Databases</li>
-        <li>Retrieval-Augmented Generation</li>
-        <li>AI Agents</li>
-        <li>AI Application Architecture</li>
-      </ul>
+
+**AI Engineering**
+
+- LLM APIs
+- Embeddings
+- Vector Databases
+- RAG
+- AI Agents
+- AI Application Architecture
+
+</td>
+  </tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## GitHub Activity
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/rajeshsarkar95">
+        <img src="https://res.cloudinary.com/datu4yytq/image/upload/v1793420513/Screenshot_2026-10-31_093621_pawoci.png" alt="GitHub stats" height="190" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/rajeshsarkar95?tab=repositories">
+        <img
+    src="https://res.cloudinary.com/datu4yytq/image/upload/v1793426579/Most_Used_Languages_Dashboard_ashudh.png"
+    alt="Most Used Languages"
+    height="190"
+  />
+      </a>
     </td>
   </tr>
 </table>
 
-<details>
-<summary><b>🎯 2026–2027 Engineering Goals</b></summary>
+<img src="https://streak-stats.demolab.com?user=rajeshsarkar95&background=0D1117&border=30363D&stroke=30363D&ring=8B84FF&fire=F97316&currStreakNum=C9D1D9&currStreakLabel=8B84FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="GitHub streak" width="100%" />
 
-<br />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajeshsarkar95&bg_color=0D1117&color=8B84FF&line=8B84FF&point=38BDF8&area=true&area_color=8B84FF&title_color=8B84FF&hide_border=true&radius=12&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajeshsarkar95/rajeshsarkar95/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajeshsarkar95/rajeshsarkar95/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/rajeshsarkar95/rajeshsarkar95/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+<img src="https://github-profile-trophy.vercel.app/?username=rajeshsarkar95&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies" width="100%" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+##  2026–2027 Engineering Goals
 
 - [x] Build production-grade Full Stack applications
 - [ ] Master JavaScript & TypeScript
@@ -174,36 +252,19 @@ flowchart LR
 - [ ] Contribute to Open Source
 - [ ] Grow into a stronger Software Engineer
 
-</details>
+##  Open To
 
----
+`Full Stack Developer` `MERN Stack Developer` `React Developer` `Next.js Developer` `Software Engineer` `SDE-1` `AI / Full Stack Engineer`
 
-## ✦ GitHub Activity
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<div align="center">
+##  Let's Connect
 
-<img src="https://streak-stats.demolab.com?user=rajeshsarkar95&background=0D1117&border=30363D&stroke=30363D&ring=8B84FF&fire=F97316&currStreakNum=C9D1D9&currStreakLabel=8B84FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E&border_radius=12" width="100%" alt="GitHub streak" />
+<p align="center">
+  <a href="https://github.com/rajeshsarkar95">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/rajesh-sarkar-9777b0302/">LinkedIn</a> ·
+  <a href="https://prorajeshsarkar.vercel.app/">Portfolio</a>
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajeshsarkar95&bg_color=0D1117&color=8B84FF&line=8B84FF&point=38BDF8&area=true&area_color=8B84FF&title_color=8B84FF&hide_border=true&radius=12&custom_title=Contribution%20Graph" width="100%" alt="Contribution graph" />
-
-</div>
-
----
-
-## ✦ Let's Connect
-
-<div align="center">
-
-**Open to opportunities**
-
-`Full Stack Developer` `MERN Stack Developer` `React Developer` `Next.js Developer`<br />
-`Software Engineer` `SDE-1` `AI / Full Stack Engineer`
-
-<br />
-
-<a href="https://www.linkedin.com/in/rajesh-sarkar-9777b0302/"><img src="https://img.shields.io/badge/Message%20me%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message me on LinkedIn" /></a>
-<a href="https://prorajeshsarkar.vercel.app/"><img src="https://img.shields.io/badge/View%20Portfolio-8B84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="View portfolio" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B84FF,55:38BDF8,100:34D399&height=140&section=footer&text=Build.%20Learn.%20Ship.%20Improve.&fontSize=26&fontColor=ffffff&fontAlignY=70" width="100%" alt="Build. Learn. Ship. Improve." />
-
-</div>
+<img src="./assets/footer.svg" alt="Build. Learn. Ship. Improve." width="100%" />
+make priuam for and make sure that make it proper priumium
