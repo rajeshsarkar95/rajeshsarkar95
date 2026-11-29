@@ -2,14 +2,6 @@
 
 <img src="https://res.cloudinary.com/datu4yytq/image/upload/v1793421303/banner_2_qhkm8w.svg" alt="Rajesh Sarkar — Full Stack Developer · MERN · Next.js · AI" width="100%" />
 
-<a href="https://github.com/rajeshsarkar95">
-  <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=rajeshsarkar95&theme=github-dark&hide_border=true&radius=12&custom_title=Contribution%20Graph"
-  alt="Contribution graph"
-  width="100%"
-/>
-</a>
-
 <p>
   <a href="https://prorajeshsarkar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/rajesh-sarkar-9777b0302/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -22,7 +14,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-##  About
+## 👨‍💻 About
 
 Full Stack Developer focused on building production-ready web applications with modern JavaScript, scalable APIs and clean architecture. I like turning complex requirements into reliable, maintainable software, and I'm now extending that foundation into AI-powered products using LLMs and RAG.
 
@@ -30,7 +22,7 @@ Full Stack Developer focused on building production-ready web applications with 
   <tr>
     <td width="50%" valign="top">
 
-** Currently**
+**🚀 Currently**
 
 - Advanced Full-Stack Development
 - Data Structures & Algorithms
@@ -45,11 +37,13 @@ Full Stack Developer focused on building production-ready web applications with 
 | | |
 | --- | --- |
 | **Role** | Full Stack Developer |
+| **Languages** | Java · JavaScript · TypeScript |
 | **Frontend** | React · Next.js · TypeScript |
 | **Backend** | Node.js · Express · REST APIs |
 | **Data** | MongoDB · MySQL · PostgreSQL |
 | **Real-time** | Socket.IO |
-| **Cloud** | AWS · Vercel · Render |
+| **Cloud** | AWS · Vercel · Render · Cloudinary |
+| **Design** | Figma |
 
 </td>
   </tr>
@@ -57,36 +51,50 @@ Full Stack Developer focused on building production-ready web applications with 
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-##  Tech Stack
+## 🧰 Tech Stack
 
 <table>
   <tr>
-    <td width="190"><b> Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux&theme=dark" alt="Frontend stack" /></td>
+    <td width="190"><b>💻 Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,js,ts,html,css&theme=dark" alt="Languages" /></td>
   </tr>
   <tr>
-    <td><b>🛠 Backend &amp; Database</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark" alt="Backend and database stack" /></td>
+    <td width="190"><b>🎨 Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,vite&theme=dark" alt="Frontend stack" /></td>
   </tr>
   <tr>
-    <td><b>☁️ Tools &amp; Cloud</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,aws,vercel,postman,docker&theme=dark" alt="Tools and cloud" /></td>
+    <td width="190"><b>🛠 Backend &amp; Database</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark" alt="Backend and database stack" /><br />
+      <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" /></td>
   </tr>
   <tr>
-    <td><b> AI Engineering</b></td>
+    <td width="190"><b>✏️ Design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Design tools" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>☁️ Cloud &amp; Deployment</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,vercel,docker&theme=dark" alt="Cloud and deployment" /><br />
+      <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>🔧 Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,postman,vscode,npm&theme=dark" alt="Developer tools" /></td>
+  </tr>
+  <tr>
+    <td><b>🤖 AI Engineering</b></td>
     <td>LLM APIs · RAG · AI Assistants · Prompt Engineering · AI-powered Web Apps</td>
   </tr>
 </table>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-##  Featured Projects
+## 🌟 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-###  EduManage
+### EduManage
 **Education Management Platform**
 
 A full-stack platform that brings educational operations into one centralized dashboard.
@@ -105,7 +113,7 @@ A full-stack platform that brings educational operations into one centralized da
 </td>
     <td width="50%" valign="top">
 
-###  UphaarBox
+### UphaarBox
 **Modern Gifting Platform**
 
 A full-stack e-commerce application focused on smooth product discovery and a simple purchasing experience.
@@ -130,7 +138,7 @@ A full-stack e-commerce application focused on smooth product discovery and a si
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-##  AI Engineering
+## 🤖 AI Engineering
 
 My goal is to combine **Full-Stack Engineering + AI** to build practical, production-ready applications. I'm currently building and exploring document Q&A, assistants and agents on top of a RAG pipeline:
 
@@ -144,7 +152,7 @@ flowchart LR
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-##  Engineering Focus
+## 🎯 Engineering Focus
 
 ```mermaid
 %%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1a1440','primaryBorderColor':'#8b84ff','primaryTextColor':'#e6e6ff','lineColor':'#38bdf8','tertiaryColor':'#0b0a1f'}}}%%
@@ -163,7 +171,7 @@ flowchart TB
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## Currently Learning
+## 📚 Currently Learning
 
 **Data Structures & Algorithms**
 
@@ -201,7 +209,7 @@ flowchart TB
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## GitHub Activity
+## 📈 GitHub Activity
 
 <div align="center">
 
@@ -240,7 +248,7 @@ flowchart TB
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-##  2026–2027 Engineering Goals
+## 🏁 2026–2027 Engineering Goals
 
 - [x] Build production-grade Full Stack applications
 - [ ] Master JavaScript & TypeScript
@@ -252,13 +260,13 @@ flowchart TB
 - [ ] Contribute to Open Source
 - [ ] Grow into a stronger Software Engineer
 
-##  Open To
+## 💼 Open To
 
 `Full Stack Developer` `MERN Stack Developer` `React Developer` `Next.js Developer` `Software Engineer` `SDE-1` `AI / Full Stack Engineer`
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-##  Let's Connect
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://github.com/rajeshsarkar95">GitHub</a> ·
@@ -267,4 +275,3 @@ flowchart TB
 </p>
 
 <img src="./assets/footer.svg" alt="Build. Learn. Ship. Improve." width="100%" />
-make priuam for and make sure that make it proper priumium
